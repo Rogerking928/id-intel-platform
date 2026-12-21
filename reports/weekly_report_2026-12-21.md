@@ -1,0 +1,101 @@
+# Global AMR & Infectious Disease Weekly Report
+_Generated 2026-12-21 · window: last 7 days · trend context: 30 days_
+
+## AI Trend Analysis
+
+**AMR & Infectious Disease Surveillance Trend Analysis**
+
+**What is being discussed most:**
+Based on aggregate data from the past 30 days (totaling 7,357 documents, with 685 recent entries predominantly driven by PubMed and CDC sources), discussions are heavily anchored in formal research literature and antimicrobial resistance (AMR) surveillance. *Escherichia coli* leads the pathogen discussions (4 documents), closely followed by multidrug-resistant threats like *Candida auris*, *Acinetobacter baumannii*, and *Klebsiella pneumoniae*. Clinically, discussions center around traditional and broad-spectrum agents—specifically amoxicillin, carbapenems, tetracycline, and ampicillin—alongside resistance markers like *mecA* and *NDM*. 
+
+**What is rising fastest:**
+Recent velocity metrics show zero-to-active surges highlighting emerging diagnostic and resistance concerns. *Escherichia coli* is rising fastest among pathogens (increase of 4 recent documents), alongside *Acinetobacter baumannii*, *Candida auris*, and *Klebsiella pneumoniae* (each up by 2). Among resistance determinants, the *mecA* gene leads the rise (3 recent documents), followed by *NDM* carbapenemases (2 documents). Concurrently, surveillance reports show sharp recent tracking increases for core therapeutics like amoxicillin (+3), ampicillin (+2), carbapenems (+2), and tetracycline (+2).
+
+**Which regions/countries stand out:**
+Geographically, research output and surveillance discussions are concentrated in China (4 documents) and the United States (3 documents), with single-document contributions noted from European and Latin American nations, including Denmark, France, Spain, the United Kingdom, and Ecuador. 
+
+**2-3 Emerging Research Directions Worth Watching:**
+1. **Carbapenem and Beta-Lactam Resistance Convergence:** The synchronized rise of *NDM* genes alongside *bla* variants and heavy clinical focus on carbapenems and amoxicillin highlights an urgent need to monitor pan-drug-resistant Gram-negative threats.
+2. **Methicillin-Resistant Gram-Positive Dynamics:** The sharp upward trajectory of the *mecA* gene points toward concentrated investigations into staphylococcal resistance mechanisms.
+3. **High-Consequence Pathogen Surveillance:** The sudden tracking velocity of critical priority pathogens like *Candida auris*, CRAB (*Acinetobacter baumannii*), and *Klebsiella pneumoniae* warrants close observation by ID clinicians managing nosocomial infection control.
+
+## This week's key infectious-disease events
+
+_No items this week._
+
+## This week's AMR highlights
+
+- **[Prevalence of primary](https://pubmed.ncbi.nlm.nih.gov/42471021/)** — PubMed, 2026-12-31 _(Antimicrobial Resistance)_
+
+## Notable publications
+
+- **[ROS-responsive H](https://pubmed.ncbi.nlm.nih.gov/42666621/)** — PubMed, 2027-01-01 _(Research Article)_
+- **[Prevalence of primary](https://pubmed.ncbi.nlm.nih.gov/42471021/)** — PubMed, 2026-12-31 _(Antimicrobial Resistance)_
+
+## Clinical trials
+
+- **[Testing a Novel Combination Treatment (Arm D) Versus Standard of Care for Intensive Phase Treatment for Mycobacterium Abscessus Pulmonary Disease in People With or Without Cystic Fibrosis in the Finding the Optimal Regimen for Mycobacterium Abscessus Treatment (FORMaT) Adaptive Platform Trial](https://clinicaltrials.gov/study/NCT07485010)** — ClinicalTrials, 2027-04-01 _(Clinical Trial)_
+- **[Prediction and Prevention of Bloodstream Infections After Kidney Transplantation](https://clinicaltrials.gov/study/NCT07407673)** — ClinicalTrials, 2027-01-01 _(Clinical Trial)_
+- **[A Clinical Trial of Resistant Potato Starch for Gut MDRO Decolonization](https://clinicaltrials.gov/study/NCT07792915)** — ClinicalTrials, 2027-01-01 _(Clinical Trial)_
+
+## Guidelines
+
+_No items this week._
+
+## Snapshot (last 30 days)
+
+**Top pathogens:**
+
+| value | documents |
+| --- | --- |
+| Escherichia coli | 4 |
+| Candida auris | 2 |
+| Acinetobacter baumannii | 2 |
+| Klebsiella pneumoniae | 2 |
+| Bordetella spp. | 1 |
+| Aeromonas veronii | 1 |
+| Bartonella elizabethae | 1 |
+| Campylobacter jejuni | 1 |
+
+**Top resistance mechanisms:**
+
+| value | documents |
+| --- | --- |
+| mecA | 3 |
+| NDM | 2 |
+| IS26 | 1 |
+| 16S rRNA | 1 |
+| acrB | 1 |
+| aph(6)-Id | 1 |
+| bla KPC | 1 |
+| aac(6')-Iaa | 1 |
+
+**Top antibiotics:**
+
+| value | documents |
+| --- | --- |
+| amoxicillin | 3 |
+| carbapenem | 2 |
+| tetracycline | 2 |
+| ampicillin | 2 |
+| Amikacin | 1 |
+| Cefoxitin | 1 |
+| Ceftriaxone | 1 |
+| Cilastatin | 1 |
+
+**Most active countries:**
+
+| value | documents |
+| --- | --- |
+| China | 4 |
+| United States | 3 |
+| Ecuador | 1 |
+| Denmark | 1 |
+| France | 1 |
+| Spain | 1 |
+| Thailand | 1 |
+| United Kingdom | 1 |
+
+
+---
+_Data: WHO DON, CDC, ECDC, PubMed, ClinicalTrials.gov, GLASS (open-source). Generated by the ID-Intel platform._
